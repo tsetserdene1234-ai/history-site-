@@ -1,0 +1,27 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+  }
+  
+  #landing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: #222;
+    color: white;
+    flex-direction: column;
+  }
+  
+  #start-btn {
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background: #f90;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+  }
+  
